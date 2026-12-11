@@ -10,13 +10,13 @@ assets/css/style.css  all styles (light and dark mode, responsive)
 assets/js/main.js     scroll reveal, publication filters, figure lightbox
 assets/img/photo.jpg  profile photo
 cv.pdf                CV (public copy, without the phone number)
-robots.txt, sitemap.xml  search-engine files
+sitemap.xml          search-engine file
 .nojekyll             tells GitHub Pages to serve the files as they are
 ```
 
 ## Deploy on GitHub Pages
 
-1. Create a public repository named `cks0314.github.io`.
+1. Create a public repository (the live site currently uses the name `cks_website`, served at https://cks0314.github.io/cks_website/). Naming it `cks0314.github.io` instead gives the cleaner root address https://cks0314.github.io/; if you switch, update the canonical, og:url and og:image tags in `index.html` and `sitemap.xml`.
 2. Push the contents of this folder to the `main` branch.
 3. In the repository, go to Settings → Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
 4. The site is served at https://cks0314.github.io within a couple of minutes.
