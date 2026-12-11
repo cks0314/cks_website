@@ -10,3 +10,10 @@ document.querySelectorAll('.th').forEach(t=>t.onclick=()=>{lb.querySelector('img
 lb.onclick=()=>lb.close();
 const secs=[...document.querySelectorAll('nav a.l')].map(a=>[a,document.querySelector(a.getAttribute('href'))]);
 addEventListener('scroll',()=>{let c=null;secs.forEach(([a,s])=>{if(s&&s.getBoundingClientRect().top<200)c=a});secs.forEach(([a])=>a.classList.toggle('on',a===c))},{passive:true});
+
+document.querySelectorAll('.vid .play').forEach(b=>b.addEventListener('click',()=>{
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.yt+'?autoplay=1&rel=0';
+  f.allow='accelerometer; autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';
+  b.parentNode.appendChild(f);b.remove();
+}));
