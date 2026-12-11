@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cks0314.github.io/sitemap.xml

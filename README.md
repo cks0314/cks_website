@@ -9,7 +9,8 @@ index.html            page content (hero, projects, about, publications, contact
 assets/css/style.css  all styles (light and dark mode, responsive)
 assets/js/main.js     scroll reveal, publication filters, figure lightbox
 assets/img/photo.jpg  profile photo
-cv.pdf                CV (add this file; the CV button links to it)
+cv.pdf                CV (public copy, without the phone number)
+robots.txt, sitemap.xml  search-engine files
 .nojekyll             tells GitHub Pages to serve the files as they are
 ```
 
@@ -34,11 +35,10 @@ Then open http://localhost:8000.
 
 - **Publications:** each paper is an `<article class="pr" data-k="...">` block in `index.html`. `data-k` is one of `journal`, `conference`, `preprint`, `chapter` and drives the filter buttons.
 - **Projects:** each is an `<article class="proj">` block. Colours come from `--h1` and `--h2` in its `style` attribute.
+- **Videos:** project videos are click-to-play and are not downloaded until clicked.
 - **Media:** project videos and figures currently load from the individual project pages (for example `cks0314.github.io/dummy_page/static/...`). If those repositories are renamed or removed, the images here break. To make the site self-contained, copy the files into `assets/media/` and change the paths.
 - **Photo:** replace `assets/img/photo.jpg`. The frame follows the image's own proportions, so the photo is not cropped.
 
 ## Before publishing
 
-- Add `cv.pdf` at the repository root.
-- Link Prof. Jishnu Keshavan's name in the About section (it currently points to `#`).
 - Check the venue's policy on public project pages and anonymity for papers that are under review.
