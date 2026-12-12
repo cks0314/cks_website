@@ -144,6 +144,13 @@ body{transition:background-color .4s,color .4s}
 .tmode:hover{border-color:var(--acc)}.tmode svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .tmode .moon{display:none}:root[data-theme=dark] .tmode .sun{display:none}:root[data-theme=dark] .tmode .moon{display:block}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tmode .sun{display:none}:root:not([data-theme=light]) .tmode .moon{display:block}}
+
+.hero .btns{flex-wrap:nowrap;gap:8px}.hero .btns .btn{padding:9px 14px;font-size:14px;white-space:nowrap}
+@media(max-width:820px){.hero .btns{flex-wrap:wrap}}
+
+.hero .btns{flex-wrap:nowrap;gap:6px}.hero .btns .btn{padding:8px 11px;font-size:13px;white-space:nowrap}
+.hero .sub:first-of-type{font-size:19px;color:var(--fg);line-height:1.55}
+@media(max-width:820px){.hero .btns{flex-wrap:wrap}}
 </style></head><body>
 <nav id="nav"><div class="w"><b>Chandan Kumar Sah</b><a class="l" href="#work">Work</a><a class="l" href="#publications">Publications</a><a class="l" href="#contact">Contact</a><button class="tmode" id="tg" type="button" aria-label="Toggle light and dark mode"><svg class="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button></div></nav>
 
@@ -152,8 +159,9 @@ body{transition:background-color .4s,color .4s}
 <p class="role">Research Associate · DACAS Lab</p>
 <h1>Chandan Kumar Sah</h1>
 <p class="aff">Department of Mechanical Engineering<br>Indian Institute of Science, Bengaluru</p>
-<p class="sub">I develop data-driven methods that let robots learn their own dynamics and act on them safely. My work so far has combined Koopman-operator learning with constrained and safety-critical control, applied to redundant manipulators, aerial vehicles and multi-robot systems.</p>
-<p class="sub">I work with <a href="https://mecheng.iisc.ac.in/jk/">Prof. Jishnu Keshavan</a> at the Indian Institute of Science, where I also completed my M.Tech (Research) and received the Best Thesis Award.</p>
+<p class="sub">My research lies at the intersection of robotics, learning, and control, with a focus on developing mathematical and computational tools for reliable autonomous systems.</p>
+<p class="sub">I am interested in data-driven modeling of nonlinear dynamical systems, adaptive and continual learning, model predictive control, and safety-critical control. My work spans Koopman operator theory, control barrier functions, and neural network-based methods, addressing challenges in constrained control, online adaptation, and safe coordination of robotic systems.</p>
+<p class="sub">I explore these ideas across a range of platforms, including robotic manipulators, aerial robots, and multi-robot systems, with growing interests in reinforcement learning, aerial manipulation, and event-based perception.</p>
 <div class="now"><span class="now-l">Current research interests</span><p>I am currently exploring aerial manipulation with quadrotors, differentiable model predictive control for reinforcement learning, new geometric constructions for control barrier functions, certified online adaptation of quadrotor models, and obstacle avoidance from event cameras using spiking neural networks.</p></div>
 <div class="btns"><a class="btn p" href="#work">Research</a><a class="btn" href="#publications">Publications</a><a class="btn" href="https://scholar.google.com/citations?user=MOxhHeEAAAAJ&hl=en">Google Scholar</a><a class="btn" href="https://github.com/cks0314">GitHub</a><a class="btn" href="https://www.linkedin.com/in/chandan-kumar-sah-56a792212">LinkedIn</a><a class="btn" href="cv.pdf">CV</a></div>
 </div>
@@ -204,7 +212,7 @@ body{transition:background-color .4s,color .4s}
 <p class="eyebrow">Publications</p><h2>Papers</h2>
 <div class="fl" id="fl"><button class="fb on" data-f="all">All</button><button class="fb" data-f="journal">Journal</button><button class="fb" data-f="conference">Conference</button><button class="fb" data-f="preprint">Preprint</button><button class="fb" data-f="chapter">Book chapter</button></div>
 <div id="pl">
-<article class="pr" data-k="preprint"><div class="y">2026</div><div class="pc"><h4>Adversarially Robust Geometric Safety Certificates for Nonholonomic Robots Against Maneuvering Obstacles</h4><p>Bazeela Banday, <span class="me">Chandan Kumar Sah</span>, Jishnu Keshavan</p><p class="v">arXiv:2609.37126</p></div><div class="pl"><span class="kd">Preprint</span><a href="https://arxiv.org/abs/2609.37126">arXiv</a><a href="https://cks0314.github.io/dummy_page/">Project</a><a href="https://github.com/cks0314/Adversarial-DPCBF">Code</a></div></article>
+<article class="pr" data-k="preprint"><div class="y">2026</div><div class="pc"><h4>Adversarially Robust Geometric Safety Certificates for Nonholonomic Robots Against Maneuvering Obstacles</h4><p><span class="me">Chandan Kumar Sah</span>, Bazeela Banday, Jishnu Keshavan</p><p class="v">arXiv:2609.37126</p></div><div class="pl"><span class="kd">Preprint</span><a href="https://arxiv.org/abs/2609.37126">arXiv</a><a href="https://cks0314.github.io/dummy_page/">Project</a><a href="https://github.com/cks0314/Adversarial-DPCBF">Code</a></div></article>
 <article class="pr" data-k="preprint"><div class="y">2026</div><div class="pc"><h4>Exact feasibility certification and optimal responsibility allocation for multi-robot CBF safety filters</h4><p><span class="me">Chandan Kumar Sah</span>, Jishnu Keshavan</p><p class="v">arXiv:2609.14935</p></div><div class="pl"><span class="kd">Preprint</span><a href="https://arxiv.org/abs/2609.14935">arXiv</a><a href="https://cks0314.github.io/page_multi_CBF_feasibililty/">Project</a><a href="https://github.com/cks0314/multi_CBF_feasibililty">Code</a></div></article>
 <article class="pr" data-k="preprint"><div class="y">2026</div><div class="pc"><h4>ASACK: Adaptive Safe Active Continual Koopman Learning for Uncertain Systems with Contractive Guarantees</h4><p><span class="me">Chandan Kumar Sah</span>, Rajpal Singh, Jishnu Keshavan</p><p class="v">arXiv:2605.09659</p></div><div class="pl"><span class="kd">Preprint</span><a href="https://arxiv.org/abs/2605.09659">arXiv</a><a href="https://cks0314.github.io/ASACK_project_page/">Project</a></div></article>
 <article class="pr" data-k="chapter"><div class="y">2026</div><div class="pc"><h4>Data-Driven Approaches to Real-Time Constrained Tracking Control of Redundant Manipulators</h4><p>Rajpal Singh, <span class="me">Chandan Kumar Sah</span>, Jishnu Keshavan</p><p class="v">Assistive Robotics, Vol. 2, Taylor &amp; Francis (CRC Press), pp. 1–15</p></div><div class="pl"><span class="kd">Book chapter</span></div></article>
